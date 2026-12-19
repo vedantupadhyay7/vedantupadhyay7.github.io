@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vedant Upadhyay | Neuromorphic &amp; VLSI Researcher, IIT (ISM) Dhanbad</title>
+  <meta name="description" content="Vedant Upadhyay is a Ph.D. scholar at IIT (ISM) Dhanbad designing brain-inspired, ultra-low-power CMOS and memristive circuits for edge intelligence.">
+  <meta name="author" content="Vedant Upadhyay">
+  <meta property="og:title" content="Vedant Upadhyay | Intelligent Electronic Systems">
+  <meta property="og:description" content="Ph.D. scholar, Nanoelectronics and VLSI Research Laboratory, IIT (ISM) Dhanbad. Neuromorphic computing, memristive systems and low-power VLSI.">
+  <meta property="og:image" content="assets/img/vedant.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply saved / system theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem('vu-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+<!-- ========== SVG ICON SPRITE ========== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".5"/><path d="M9 2v4M12 2v4M15 2v4M9 18v4M12 18v4M15 18v4M2 9h4M2 12h4M2 15h4M18 9h4M18 12h4M18 15h4"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3.5a3 3 0 0 0-3 3 3 3 0 0 0-2.5 4.5A3.2 3.2 0 0 0 5 16.5a3 3 0 0 0 4.5 3.5V3.5Z"/><path d="M14.5 3.5a3 3 0 0 1 3 3 3 3 0 0 1 2.5 4.5 3.2 3.2 0 0 1-1 5.5 3 3 0 0 1-4.5 3.5V3.5Z"/><path d="M9.5 9H7.5M9.5 14H7M14.5 9h2M14.5 14H17"/></symbol>
+    <symbol id="i-memristor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4"/><rect x="6" y="8" width="12" height="8" rx="1"/><path d="M6 8v8M15.5 8v8" stroke-width="2.4"/><path d="M8 12h1.5v-2h2v4h2v-2H15"/><path d="M18 12h4"/></symbol>
+    <symbol id="i-wafer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M7 7h3v3H7zM10.5 7h3v3h-3zM14 7h3v3h-3zM7 10.5h3v3H7zM10.5 10.5h3v3h-3zM14 10.5h3v3h-3zM7 14h3v3H7zM10.5 14h3v3h-3zM14 14h3v3h-3z" stroke-width="1"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h3l2-6 3 12 3-14 3 12 2-4h4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.5Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5Z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14 -1.5 7 5-2.5 5 2.5-1.5-7"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  </defs>
+</svg>
+
+<!-- ========== NAVBAR ========== -->
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Vedant Upadhyay, home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-text">
+        <strong>Vedant Upadhyay</strong>
+        <small>Ph.D. Scholar &nbsp;|&nbsp; IIT (ISM) Dhanbad</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#iep-2026">IEP 2026</a>
+      <a href="#experience">Experience</a>
+      <a href="#people">People</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="ic ic-sun"><use href="#i-sun"/></svg>
+        <svg class="ic ic-moon"><use href="#i-moon"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg class="ic"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <!-- floating background tiles (buoyancy) -->
+  <div class="float-field" aria-hidden="true" id="floatField"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="sq"></span>Exploring the frontiers of</p>
+      <h1 class="hero-title">Intelligent<br>Electronic Systems<span class="dot">.</span></h1>
+      <p class="hero-lead">
+        I'm <strong>Vedant Upadhyay</strong>, a Ph.D. scholar at <strong>IIT (ISM) Dhanbad</strong> under the
+        MeitY Visvesvaraya PhD Scheme. I design brain-inspired, ultra-low-power CMOS and memristive circuits
+        for <strong>neuromorphic computing</strong> and edge intelligence.
+      </p>
+      <div class="hero-cta">
+        <a href="#research" class="btn btn-primary">Explore Research <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="assets/cv/Vedant_Upadhyay_CV.pdf" class="btn btn-ghost" download>Download CV <svg class="ic"><use href="#i-download"/></svg></a>
+      </div>
+      <ul class="hero-stats">
+        <li><b data-count="8">8</b><span>Journal<br>publications</span></li>
+        <li><b data-count="3">3</b><span>First-author<br>papers</span></li>
+        <li><b data-count="9">9</b><span>Manuscripts<br>reviewed</span></li>
+        <li><b data-count="5">5</b><span>Journals as<br>reviewer</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-stage reveal" aria-hidden="false">
+      <!-- 3D chip cube -->
+      <div class="cube-wrap buoy" style="--dur:7s;--amp:16px;--tilt:1.6deg" aria-hidden="true">
+        <div class="cube-scene">
+          <div class="cube" id="heroCube">
+            <div class="face f-front"></div>
+            <div class="face f-back"></div>
+            <div class="face f-right"></div>
+            <div class="face f-left"></div>
+            <div class="face f-top"></div>
+            <div class="face f-bottom"></div>
+          </div>
+        </div>
+      </div>
+      <div class="cube-shadow" aria-hidden="true"></div>
+
+      <!-- Photo tile beside the headline -->
+      <figure class="photo-tile buoy" style="--dur:8.5s;--amp:10px;--tilt:-1deg;--delay:-2s">
+        <img src="assets/img/vedant.jpg" alt="Portrait of Vedant Upadhyay" width="443" height="563">
+        <figcaption>
+          <strong>Vedant Upadhyay</strong>
+          <span>Nanoelectronics &amp; VLSI Lab</span>
+        </figcaption>
+      </figure>
+
+      <!-- Floating badge -->
+      <a href="#featured" class="float-badge buoy" style="--dur:6.5s;--amp:8px;--tilt:1deg;--delay:-1s">
+        <svg class="ic"><use href="#i-star"/></svg>
+        <span><b>Publication of the Year 2026</b><small>IEEE TVLSI · first author</small></span>
+      </a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-photo reveal">
+      <div class="photo-frame">
+        <img src="assets/img/vedant.jpg" alt="Vedant Upadhyay" loading="lazy" width="443" height="563">
+        <span class="corner c1"></span><span class="corner c2"></span>
+      </div>
+      <ul class="quick-facts">
+        <li><svg class="ic"><use href="#i-pin"/></svg> IIT (ISM) Dhanbad, Jharkhand, India</li>
+        <li><svg class="ic"><use href="#i-cap"/></svg> Ph.D. (2025 – present)</li>
+        <li><svg class="ic"><use href="#i-mail"/></svg> <a href="mailto:jnuvedant88@gmail.com">jnuvedant88@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="about-copy reveal">
+      <p class="eyebrow"><span class="sq"></span>About</p>
+      <h2 class="section-title">Brain-inspired circuits,<br>from schematic to silicon.</h2>
+      <p>
+        I am a Ph.D. scholar at the <a href="https://people.iitism.ac.in/~nanoelectronics/index.html" target="_blank" rel="noopener">Nanoelectronics and VLSI Research Laboratory</a>,
+        Department of Electronics Engineering, IIT (ISM) Dhanbad, working under
+        <a href="https://www.iitism.ac.in/faculty-details?faculty=rajeev" target="_blank" rel="noopener">Prof. Rajeev Kumar Ranjan</a>.
+        My Ph.D. is supported by the <strong>Visvesvaraya PhD Scheme for Electronics &amp; IT</strong> (MeitY, Government of India).
+      </p>
+      <p>
+        My thesis, <em>“Hybrid CMOS-Based Mixed-Signal Neuromorphic Architecture for Edge Intelligence”</em>, explores
+        spiking neuron circuits, memristive synapses and crossbar architectures that compute where the data lives,
+        at picojoule and femtojoule energy budgets. I verify my designs in 65 nm CMOS simulation and on working hardware prototypes.
+      </p>
+      <p>
+        Before IIT (ISM), I completed a dual B.Tech (ECE) + M.Tech (VLSI) degree at <strong>Jawaharlal Nehru University</strong>, New Delhi,
+        with M.Tech coursework at <strong>IIT Delhi</strong> under the JNU–IIT Delhi MoU. I collaborate with
+        <strong>Prof. Sung-Mo (Steve) Kang</strong> (UC Santa Cruz), co-author of the foundational 1976 theory of memristive devices.
+      </p>
+      <div class="tag-row">
+        <span class="tag">Neuromorphic Computing</span>
+        <span class="tag">Spiking Neural Networks</span>
+        <span class="tag">Memristor Emulators</span>
+        <span class="tag">In-Memory Computing</span>
+        <span class="tag">Analog &amp; Mixed-Signal VLSI</span>
+        <span class="tag">Low-Power CMOS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== RESEARCH HIGHLIGHTS ========== -->
+<section class="section section-alt" id="research">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow"><span class="sq"></span>Research highlights</p>
+        <h2 class="section-title">What I work on</h2>
+      </div>
+      <a href="#publications" class="link-arrow">View publications <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+
+    <div class="research-grid">
+      <article class="r-card reveal">
+        <span class="r-num">01</span>
+        <div class="r-icon"><svg><use href="#i-brain"/></svg></div>
+        <h3>Neuromorphic Computing</h3>
+        <p>Spiking LIF neuron circuits, winner-take-all logic and crossbar arrays for pattern and character recognition.</p>
+      </article>
+      <article class="r-card reveal">
+        <span class="r-num">02</span>
+        <div class="r-icon"><svg><use href="#i-memristor"/></svg></div>
+        <h3>Memristive Systems</h3>
+        <p>Memristor, memcapacitor and meminductor emulators, and their use as synapses and in in-memory computing.</p>
+      </article>
+      <article class="r-card reveal">
+        <span class="r-num">03</span>
+        <div class="r-icon"><svg><use href="#i-chip"/></svg></div>
+        <h3>VLSI &amp; CMOS Design</h3>
+        <p>Full-custom 65 nm analog and mixed-signal design, layout and post-layout verification in Cadence Virtuoso.</p>
+      </article>
+      <article class="r-card reveal">
+        <span class="r-num">04</span>
+        <div class="r-icon"><svg><use href="#i-wafer"/></svg></div>
+        <h3>Semiconductor Technology</h3>
+        <p>Hands-on cleanroom fabrication: oxidation, ion implantation, photolithography, RIE, CVD and SEM.</p>
+      </article>
+    </div>
+
+    <!-- Key numbers -->
+    <div class="metrics reveal">
+      <div class="metric"><b>64.55&nbsp;pJ</b><span>energy per inference, 36-class alphanumeric recogniser</span></div>
+      <div class="metric"><b>12.48&nbsp;fJ</b><span>per spike, meminductor-based neuron</span></div>
+      <div class="metric"><b>1&nbsp;GHz @ 1.23&nbsp;nW</b><span>7-transistor MOS-only meminductor emulator</span></div>
+      <div class="metric"><b>&gt;95%</b><span>accuracy with 2–3 corrupted pixels</span></div>
+    </div>
+
+    <!-- Featured paper -->
+    <article class="featured reveal" id="featured">
+      <div class="featured-badge"><svg class="ic"><use href="#i-star"/></svg> Lab's Publication of the Year 2026</div>
+      <div class="featured-grid">
+        <div>
+          <p class="featured-venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems · vol. 34, no. 6, 2026 · First author</p>
+          <h3>Design of a 65 nm CMOS Neuromorphic Circuit for Sequential Alphanumeric Pattern Detection with Experimental Verification</h3>
+          <p>
+            A brain-inspired circuit that recognises letters and digits (A–Z, 0–9) from 8×8 pixel images. Spiking neurons compare the input
+            pixel by pixel with stored patterns and a column fires only where pixels don't match, so the pattern with the fewest spikes wins.
+            Unlike count-based designs, it can tell apart characters with the same number of pixels but different shapes. Verified in 65 nm
+            simulation and on a working breadboard prototype, it reads the word <strong>“NEURO3”</strong> as a sequence.
+          </p>
+          <a class="btn btn-primary btn-sm" href="https://doi.org/10.1109/TVLSI.2026.3674147" target="_blank" rel="noopener">Read on IEEE Xplore <svg class="ic"><use href="#i-ext"/></svg></a>
+        </div>
+        <ul class="featured-facts">
+          <li><b>64 × 36</b> crossbar, 36 classes</li>
+          <li><b>25.82 µW</b> per column</li>
+          <li><b>~608 µm²</b> per modular cell</li>
+          <li><b>1 MHz</b> real-time input rate</li>
+          <li><b>0.49 pJ</b> per spike (LIF neuron)</li>
+          <li><b>200-run</b> Monte Carlo verified</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== PUBLICATIONS ========== -->
+<section class="section" id="publications">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow"><span class="sq"></span>Publications</p>
+        <h2 class="section-title">Journal articles</h2>
+        <p class="section-sub">8 peer-reviewed journal papers in IEEE, Elsevier and Springer Nature venues. <b>V. Upadhyay</b> is highlighted.</p>
+      </div>
+    </div>
+
+    <div class="pub-tools reveal">
+      <div class="chips" role="tablist" aria-label="Filter publications">
+        <button class="chip active" data-filter="all">All <span>8</span></button>
+        <button class="chip" data-filter="first">First author <span>3</span></button>
+        <button class="chip" data-filter="neuro">Neuromorphic</button>
+        <button class="chip" data-filter="mem">Mem-elements</button>
+        <button class="chip" data-filter="ieee">IEEE</button>
+        <button class="chip" data-filter="elsevier">Elsevier</button>
+        <button class="chip" data-filter="springer">Springer</button>
+      </div>
+      <label class="search">
+        <svg class="ic"><use href="#i-search"/></svg>
+        <input type="search" id="pubSearch" placeholder="Search title, journal, co-author…" aria-label="Search publications">
+      </label>
+    </div>
+
+    <ol class="pub-list" id="pubList">
+      <li class="pub reveal" data-tags="first neuro ieee">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h3>Design of a 65 nm CMOS Neuromorphic Circuit for Sequential Alphanumeric Pattern Detection with Experimental Verification</h3>
+          <p class="pub-authors"><b>V. Upadhyay</b>, N. Singhal, B. S. Makhdoomi, V. Saxena, R. K. Ranjan, S.-M. Kang</p>
+          <p class="pub-venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems, vol. 34, no. 6, 2026</p>
+          <div class="pub-meta">
+            <span class="badge b-star"><svg class="ic"><use href="#i-star"/></svg> Publication of the Year 2026</span>
+            <span class="badge b-first">First author</span>
+            <span class="badge b-q">WoS Q2</span>
+            <span class="badge b-cite">Cited by 4</span>
+            <a class="doi" href="https://doi.org/10.1109/TVLSI.2026.3674147" target="_blank" rel="noopener">DOI: 10.1109/TVLSI.2026.3674147 <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+      <li class="pub reveal" data-tags="first mem springer">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h3>A Passive Symmetrical Memristor Emulator Circuit with Applications in Square Wave Generator, Chaotic Oscillator, and Digital Logic Gates</h3>
+          <p class="pub-authors"><b>V. Upadhyay</b>, K. K. Kumar, R. K. Gupta, V. Saxena, R. K. Ranjan</p>
+          <p class="pub-venue">Circuits, Systems, and Signal Processing (Springer), Feb. 2026</p>
+          <div class="pub-meta">
+            <span class="badge b-first">First author</span>
+            <span class="badge b-q">WoS Q3</span>
+            <span class="badge b-cite">Cited by 8</span>
+            <a class="doi" href="https://doi.org/10.1007/s00034-025-03479-x" target="_blank" rel="noopener">DOI: 10.1007/s00034-025-03479-x <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+      <li class="pub reveal" data-tags="first neuro mem elsevier">
+        <div class="pub-year">2027</div>
+        <div class="pub-body">
+          <h3>A Memristive Membrane Integrate-and-Fire Neuron Using 4T1C Memristor Emulator for Neuromorphic Processing and In-Memory Computing</h3>
+          <p class="pub-authors"><b>V. Upadhyay</b>, K. K. Kumar, R. K. Gupta, V. Saxena, R. K. Ranjan</p>
+          <p class="pub-venue">Integration, the VLSI Journal (Elsevier), vol. 113, p. 102951, Mar. 2027</p>
+          <div class="pub-meta">
+            <span class="badge b-first">First author</span>
+            <span class="badge b-q">WoS Q2</span>
+            <a class="doi" href="https://doi.org/10.1016/j.vlsi.2026.102951" target="_blank" rel="noopener">DOI: 10.1016/j.vlsi.2026.102951 <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+      <li class="pub reveal" data-tags="mem review springer">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h3>A Comprehensive Review of Memcapacitor Devices and Emulator Architectures for Nonlinear, Chaotic, and Advanced Electronic Applications</h3>
+          <p class="pub-authors">B. S. Makhdoomi, <b>V. Upadhyay</b>, R. K. Ranjan, M. Sahoo</p>
+          <p class="pub-venue">Nonlinear Dynamics (Springer), 2026</p>
+          <div class="pub-meta">
+            <span class="badge b-q b-q1">WoS Q1</span>
+            <span class="badge">Review</span>
+            <a class="doi" href="https://doi.org/10.1007/s11071-026-12979-7" target="_blank" rel="noopener">DOI: 10.1007/s11071-026-12979-7 <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+      <li class="pub reveal" data-tags="neuro mem ieee">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h3>A Minimalist CMOS Memelement-Based Neuromorphic Architecture for Energy-Efficient Spike-Driven Pattern Classification</h3>
+          <p class="pub-authors">S. Maji, B. S. Makhdoomi, <b>V. Upadhyay</b>, N. Singhal, R. K. Ranjan, S.-M. Kang</p>
+          <p class="pub-venue">IEEE Transactions on Circuits and Systems for Artificial Intelligence, 2026</p>
+          <div class="pub-meta">
+            <span class="badge b-cite">Cited by 3</span>
+            <a class="doi" href="https://doi.org/10.1109/TCASAI.2026.3702575" target="_blank" rel="noopener">DOI: 10.1109/TCASAI.2026.3702575 <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+      <li class="pub reveal" data-tags="neuro mem ieee">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h3>Compact Memristor Emulator with SDDP for Integrated Neuromorphic Temporal Learning</h3>
+          <p class="pub-authors">S. Bediga, T. K. Sharma, A. Kalakola, <b>V. Upadhyay</b>, R. K. Ranjan, S.-M. Kang</p>
+          <p class="pub-venue">IEEE Transactions on Circuits and Systems for Artificial Intelligence, Mar. 2026</p>
+          <div class="pub-meta">
+            <span class="badge b-cite">Cited by 4</span>
+            <a class="doi" href="https://doi.org/10.1109/TCASAI.2026.3676004" target="_blank" rel="noopener">DOI: 10.1109/TCASAI.2026.3676004 <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+      <li class="pub reveal" data-tags="neuro mem elsevier">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h3>A Compact Leaky Integrate-and-Fire Neuron and Memristor-Based Neuromorphic Architecture for Shape Classifications</h3>
+          <p class="pub-authors">S. Maji, N. Singhal, <b>V. Upadhyay</b>, B. S. Makhdoomi, R. K. Ranjan</p>
+          <p class="pub-venue">AEU – International Journal of Electronics and Communications (Elsevier), Article 156523, 2026</p>
+          <div class="pub-meta">
+            <span class="badge b-q">WoS Q2</span>
+            <span class="badge b-cite">Cited by 4</span>
+            <a class="doi" href="https://doi.org/10.1016/j.aeue.2026.156523" target="_blank" rel="noopener">DOI: 10.1016/j.aeue.2026.156523 <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+      <li class="pub reveal" data-tags="neuro mem elsevier">
+        <div class="pub-year">2026</div>
+        <div class="pub-body">
+          <h3>An Event-Driven Bio-Inspired Associative Learning Circuit Using CCTA-Controlled Memcapacitive Emulator with Spike Generation</h3>
+          <p class="pub-authors">R. Jaiswal, B. S. Makhdoomi, <b>V. Upadhyay</b>, R. K. Ranjan</p>
+          <p class="pub-venue">Integration, the VLSI Journal (Elsevier), p. 102717, Mar. 2026</p>
+          <div class="pub-meta">
+            <span class="badge b-q">WoS Q2</span>
+            <span class="badge b-cite">Cited by 3</span>
+            <a class="doi" href="https://doi.org/10.1016/j.vlsi.2026.102717" target="_blank" rel="noopener">DOI: 10.1016/j.vlsi.2026.102717 <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </li>
+    </ol>
+    <p class="pub-empty" id="pubEmpty" hidden>No publications match that search.</p>
+    <p class="fine">Citation counts from OpenAlex, December 2026. See the profiles below for live numbers.</p>
+
+    <!-- Research profiles -->
+    <div class="profiles reveal" id="profiles">
+      <h3 class="sub-title">Research profiles</h3>
+      <div class="profile-grid">
+        <a class="profile" href="https://scholar.google.com/citations?user=V34jg3cAAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="p-logo" style="--c:#4285F4">GS</span><span><b>Google Scholar</b><small>Citations &amp; h-index</small></span></a>
+        <a class="profile" href="https://orcid.org/0009-0003-3311-6755" target="_blank" rel="noopener"><span class="p-logo" style="--c:#A6CE39">iD</span><span><b>ORCID</b><small>0009-0003-3311-6755</small></span></a>
+        <a class="profile" href="https://www.scopus.com/authid/detail.uri?authorId=60375662600" target="_blank" rel="noopener"><span class="p-logo" style="--c:#E9711C">Sc</span><span><b>Scopus</b><small>Author ID 60375662600</small></span></a>
+        <a class="profile" href="https://ieeexplore.ieee.org/author/516847514984901" target="_blank" rel="noopener"><span class="p-logo" style="--c:#00629B">IE</span><span><b>IEEE Xplore</b><small>Author profile</small></span></a>
+        <a class="profile" href="https://www.semanticscholar.org/author/2222228133" target="_blank" rel="noopener"><span class="p-logo" style="--c:#1857B6">S2</span><span><b>Semantic Scholar</b><small>Papers &amp; citations</small></span></a>
+        <a class="profile" href="https://sciprofiles.com/profile/endioni" target="_blank" rel="noopener"><span class="p-logo" style="--c:#4F5671">SP</span><span><b>SciProfiles</b><small>8 journal articles</small></span></a>
+        <a class="profile" href="https://openalex.org/A5112953651" target="_blank" rel="noopener"><span class="p-logo" style="--c:#C2410C">OA</span><span><b>OpenAlex</b><small>Open scholarly graph</small></span></a>
+        <a class="profile" href="https://www.scilit.com/scholars/019f2a5739e47201b51172541aa49b5d" target="_blank" rel="noopener"><span class="p-logo" style="--c:#0F766E">SL</span><span><b>Scilit</b><small>Scholar profile</small></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== IEP 2026 HIGHLIGHT ========== -->
+<section class="section iep" id="iep-2026">
+  <div class="iep-tiles" aria-hidden="true" id="iepTiles"></div>
+  <div class="container">
+    <div class="iep-head reveal">
+      <p class="eyebrow light"><span class="sq"></span>Featured leadership · July 2026</p>
+      <h2 class="section-title">Chief Student Coordinator,<br>IEP 2026</h2>
+      <p class="iep-lead">
+        Instruction Enhancement Programme on <strong>Advanced Semiconductor Design Techniques Using Modern VLSI EDA Tools</strong>,
+        IIT (ISM) Dhanbad. A national programme sponsored by <strong>MeitY, Government of India</strong>, under the
+        <strong>Chips to Startup (C2S)</strong> Programme.
+      </p>
+    </div>
+
+    <div class="iep-grid">
+      <div class="iep-info reveal">
+        <ul class="iep-stats">
+          <li><b>5</b><span>days, 13–17 July 2026</span></li>
+          <li><b>10</b><span>expert sessions</span></li>
+          <li><b>10</b><span>hands-on labs</span></li>
+          <li><b>2</b><span>roles: coordinator &amp; lab instructor</span></li>
+        </ul>
+
+        <h3>My role</h3>
+        <ul class="ticks">
+          <li><b>Chief Student Coordinator.</b> Ran the five-day national programme for participants from academia and industry: sessions, speakers, lab scheduling, registration and logistics. Main point of contact between faculty, experts and participants.</li>
+          <li><b>Laboratory Instructor.</b> Taught the hands-on Cadence Virtuoso labs on CMOS layout, DRC, LVS, PEX, pad-ring design and post-layout verification, taking participants from <em>schematic to GDSII</em>.</li>
+        </ul>
+
+        <h3>Topics covered</h3>
+        <div class="tag-row">
+          <span class="tag">TCAD simulation</span><span class="tag">Hybrid CMOS-NVM accelerators</span>
+          <span class="tag">Cadence Virtuoso custom IC</span><span class="tag">Digital design with Verilog</span>
+          <span class="tag">PEX &amp; post-layout simulation</span><span class="tag">CMOS analog physical design</span>
+          <span class="tag">Mixed-signal ASICs &amp; FPGAs for space</span><span class="tag">IC tape-out</span>
+        </div>
+
+        <div class="iep-links">
+          <a class="btn btn-light btn-sm" href="https://people.iitism.ac.in/~nanoelectronics/programmes.html#iep-2026" target="_blank" rel="noopener">Programme page <svg class="ic"><use href="#i-ext"/></svg></a>
+          <a class="btn btn-outline-light btn-sm" href="https://c2s.gov.in/IEP_ISM_Dhanbad/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-play"/></svg> Session recordings (C2S)</a>
+        </div>
+        <p class="iep-org">Organised by Prof. Rajeev Kumar Ranjan, Nanoelectronics &amp; VLSI Research Laboratory.</p>
+      </div>
+
+      <figure class="iep-hero reveal">
+        <button class="lb-open" data-src="assets/img/iep/iep-2026-08.jpg" data-cap="The IEP 2026 organising team and volunteers">
+          <img src="assets/img/iep/iep-2026-08-sm.jpg" alt="IEP 2026 organising team and volunteers at IIT (ISM) Dhanbad" loading="lazy">
+        </button>
+        <figcaption>The IEP 2026 organising team and volunteers</figcaption>
+      </figure>
+    </div>
+
+    <div class="gallery reveal" id="iepGallery">
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-06.jpg" data-cap="Inauguration: lighting of the lamp"><img src="assets/img/iep/iep-2026-06-sm.jpg" alt="Inauguration lamp lighting" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-03.jpg" data-cap="Participants with a speaker in the VLSI design lab"><img src="assets/img/iep/iep-2026-03-sm.jpg" alt="Participants in the VLSI design lab" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-04.jpg" data-cap="Hands-on “Wells Module” lab, 16 July 2026"><img src="assets/img/iep/iep-2026-04-sm.jpg" alt="Hands-on lab session" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-07.jpg" data-cap="Participants with their certificates"><img src="assets/img/iep/iep-2026-07-sm.jpg" alt="Participants with certificates" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-01.jpg" data-cap="An expert speaker being honoured"><img src="assets/img/iep/iep-2026-01-sm.jpg" alt="Speaker being honoured" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-05.jpg" data-cap="An expert speaker being honoured"><img src="assets/img/iep/iep-2026-05-sm.jpg" alt="Speaker being honoured" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-02.jpg" data-cap="An expert speaker being honoured"><img src="assets/img/iep/iep-2026-02-sm.jpg" alt="Speaker being honoured" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-09.jpg" data-cap="Inauguration of IEP 2026"><img src="assets/img/iep/iep-2026-09-sm.jpg" alt="Inauguration" loading="lazy"></button>
+      <button class="lb-open" data-src="assets/img/iep/iep-2026-10.jpg" data-cap="A guest being honoured at the inauguration"><img src="assets/img/iep/iep-2026-10-sm.jpg" alt="Guest being honoured" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE: LEADERSHIP, TEACHING, PROJECTS, REVIEW ========== -->
+<section class="section" id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow"><span class="sq"></span>Experience</p>
+        <h2 class="section-title">Leadership, teaching &amp; projects</h2>
+      </div>
+    </div>
+
+    <div class="exp-grid">
+      <article class="exp-card reveal">
+        <div class="exp-top"><span class="exp-icon"><svg><use href="#i-users"/></svg></span><span class="exp-date">2025</span></div>
+        <h3>Technical Coordinator, GIAN Course</h3>
+        <p class="exp-sub">Memristor and its Application in Neuromorphic Computations (No. 2700047) · Ministry of Education, Govt. of India · IIT (ISM) Dhanbad</p>
+        <p>Foreign faculty: Prof. Sung-Mo (Steve) Kang (UC Santa Cruz). Course coordinator: Prof. Rajeev Kumar Ranjan. 8 lectures and 3 tutorials.</p>
+        <a class="link-arrow" href="https://people.iitism.ac.in/~nanoelectronics/programmes.html#gian-2025" target="_blank" rel="noopener">Course details <svg class="ic"><use href="#i-ext"/></svg></a>
+      </article>
+
+      <article class="exp-card reveal">
+        <div class="exp-top"><span class="exp-icon"><svg><use href="#i-code"/></svg></span><span class="exp-date">2026</span></div>
+        <h3>Website Designer &amp; Developer</h3>
+        <p class="exp-sub">Nanoelectronics and VLSI Research Laboratory, IIT (ISM) Dhanbad</p>
+        <p>Designed and built the lab's official website from scratch in HTML, CSS and JavaScript: research, projects, people, publications, programmes, positions and news.</p>
+        <a class="link-arrow" href="https://people.iitism.ac.in/~nanoelectronics/index.html" target="_blank" rel="noopener">Visit the lab site <svg class="ic"><use href="#i-ext"/></svg></a>
+      </article>
+
+      <article class="exp-card reveal">
+        <div class="exp-top"><span class="exp-icon"><svg><use href="#i-brain"/></svg></span><span class="exp-date">2025 – present</span></div>
+        <h3>Ultra-Low Power Neuromorphic Spiking Architecture for Assistive Smart Glasses</h3>
+        <p class="exp-sub">MeitY-funded research project · PI: Prof. Rajeev Kumar Ranjan</p>
+        <p>Designing ultra-low-power neuromorphic architectures for wearable assistive smart glasses using CMOS and emerging memory technologies. The work has produced three peer-reviewed IEEE and SCI-indexed publications so far, with more under review.</p>
+      </article>
+
+      <article class="exp-card reveal">
+        <div class="exp-top"><span class="exp-icon"><svg><use href="#i-wafer"/></svg></span><span class="exp-date">Jan – Apr 2023</span></div>
+        <h3>Advanced Semiconductor Fabrication Techniques for Chip Design</h3>
+        <p class="exp-sub">RIE · CVD · SEM · Photolithography</p>
+        <p>Hands-on training in wafer oxidation, ion implantation, photolithography, reactive ion etching, chemical vapour deposition and scanning electron microscopy, with exposure to cleanroom CMOS process flows.</p>
+      </article>
+    </div>
+
+    <!-- Reviewer service -->
+    <div class="review reveal">
+      <div class="review-head">
+        <span class="exp-icon"><svg><use href="#i-check"/></svg></span>
+        <div>
+          <h3 class="sub-title">Journal reviewer service</h3>
+          <p class="section-sub">9 manuscripts reviewed for 5 international journals.</p>
+        </div>
+      </div>
+      <ul class="review-list">
+        <li><span>Chaos, Solitons &amp; Fractals <small>Elsevier</small></span><b>3</b></li>
+        <li><span>AEU – Int. Journal of Electronics and Communications <small>Elsevier</small></span><b>2</b></li>
+        <li><span>Scientific Reports <small>Nature Portfolio</small></span><b>2</b></li>
+        <li><span>npj Power Electronics <small>Nature Portfolio</small></span><b>1</b></li>
+        <li><span>Analog Integrated Circuits and Signal Processing <small>Springer</small></span><b>1</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS + EDUCATION + AWARDS ========== -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <p class="eyebrow"><span class="sq"></span>Skills</p>
+        <h2 class="section-title">Technical toolkit</h2>
+        <div class="skill-group">
+          <h4>Circuit design</h4>
+          <div class="tag-row"><span class="tag">Analog &amp; mixed-signal CMOS</span><span class="tag">LIF spiking neurons</span><span class="tag">Mem-element emulators</span><span class="tag">Crossbar arrays</span><span class="tag">Winner-take-all logic</span></div>
+        </div>
+        <div class="skill-group">
+          <h4>Layout &amp; verification</h4>
+          <div class="tag-row"><span class="tag">65 nm full-custom layout</span><span class="tag">DRC / LVS / PEX</span><span class="tag">Monte Carlo &amp; corners</span><span class="tag">Power &amp; energy characterisation</span></div>
+        </div>
+        <div class="skill-group">
+          <h4>EDA tools</h4>
+          <div class="tag-row"><span class="tag">Cadence Virtuoso</span><span class="tag">Virtuoso Layout XL</span><span class="tag">Cadence Encounter</span><span class="tag">ModelSim</span><span class="tag">L-Edit</span><span class="tag">Xilinx Vivado</span></div>
+        </div>
+        <div class="skill-group">
+          <h4>Languages &amp; frameworks</h4>
+          <div class="tag-row"><span class="tag">Verilog</span><span class="tag">Python</span><span class="tag">MATLAB</span><span class="tag">C</span><span class="tag">UVM</span><span class="tag">Linux</span><span class="tag">Git / GitHub</span><span class="tag">HTML / CSS / JS</span></div>
+        </div>
+        <div class="skill-group">
+          <h4>Hardware lab</h4>
+          <div class="tag-row"><span class="tag">Discrete-IC prototyping</span><span class="tag">Oscilloscope &amp; function generator</span><span class="tag">Cleanroom fabrication</span></div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <p class="eyebrow"><span class="sq"></span>Education</p>
+        <h2 class="section-title">Academic path</h2>
+        <ol class="timeline">
+          <li>
+            <span class="tl-date">2025 – present</span>
+            <h4>Ph.D., Electronics Engineering</h4>
+            <p>Indian Institute of Technology (ISM), Dhanbad · CGPA 7.8/10</p>
+            <p class="tl-note">Visvesvaraya PhD Scheme for Electronics &amp; IT, MeitY</p>
+          </li>
+          <li>
+            <span class="tl-date">2019 – 2024</span>
+            <h4>B.Tech (ECE) + M.Tech (VLSI), Dual Degree</h4>
+            <p>Jawaharlal Nehru University, New Delhi · CGPA 7.2/10</p>
+            <p class="tl-note">M.Tech coursework at IIT Delhi under the JNU–IIT Delhi MoU</p>
+          </li>
+          <li>
+            <span class="tl-date">2019</span>
+            <h4>Class XII (CBSE)</h4>
+            <p>Maa Durga Ji Sr. Sec. Vidyalaya, Jaunpur · 91.2%</p>
+          </li>
+          <li>
+            <span class="tl-date">2017</span>
+            <h4>Class X (CBSE)</h4>
+            <p>Maa Durga Ji Sr. Sec. Vidyalaya, Jaunpur · CGPA 10/10</p>
+          </li>
+        </ol>
+
+        <h3 class="sub-title awards-title">Awards &amp; achievements</h3>
+        <ul class="awards">
+          <li><b>2024</b><span>Represented the JNU chess team at Sportech'24, IIT Delhi</span></li>
+          <li><b>2023</b><span>Qualified the M.Tech (VDDT) screening test, IIT Delhi</span></li>
+          <li><b>2019</b><span>98.27 percentile among 1.2 million JEE Main aspirants</span></li>
+          <li><b>2018</b><span>Represented MDJV at the inter-school chess tournament</span></li>
+          <li><b>2016</b><span>1st rank at state level, <a href="https://bvpindia.com/projects/bharat-ko-jano/" target="_blank" rel="noopener">Bharat ko Jano</a>; represented Uttar Pradesh Prant at the national quiz</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PEOPLE ========== -->
+<section class="section" id="people">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow"><span class="sq"></span>People</p>
+        <h2 class="section-title">Mentors &amp; collaborators</h2>
+      </div>
+    </div>
+
+    <div class="mentor-grid">
+      <article class="mentor reveal">
+        <img src="assets/img/people/rajeev-kumar-ranjan.jpg" alt="Prof. Rajeev Kumar Ranjan" loading="lazy">
+        <div>
+          <span class="role-pill">Ph.D. Supervisor</span>
+          <h3>Prof. Rajeev Kumar Ranjan</h3>
+          <p class="exp-sub">Associate Professor &amp; Head, Nanoelectronics and VLSI Research Laboratory, IIT (ISM) Dhanbad · Senior Member, IEEE</p>
+          <p>70+ international journal papers; listed among Stanford/Elsevier's top 2% scientists (2023, 2024). Associate Editor, Journal of Circuits, Systems, and Computers. Co-author on all 8 of my papers.</p>
+          <div class="mini-links">
+            <a href="https://www.iitism.ac.in/faculty-details?faculty=rajeev" target="_blank" rel="noopener">Faculty page</a>
+            <a href="https://people.iitism.ac.in/~nanoelectronics/leadership.html" target="_blank" rel="noopener">Lab profile</a>
+            <a href="https://orcid.org/0000-0001-7175-2611" target="_blank" rel="noopener">ORCID</a>
+          </div>
+        </div>
+      </article>
+      <article class="mentor reveal">
+        <img src="assets/img/people/sung-mo-kang.jpg" alt="Prof. Sung-Mo (Steve) Kang" loading="lazy">
+        <div>
+          <span class="role-pill">Research Collaborator</span>
+          <h3>Prof. Sung-Mo (Steve) Kang</h3>
+          <p class="exp-sub">Distinguished Professor Emeritus, UC Santa Cruz · President Emeritus, KAIST · Chancellor Emeritus, UC Merced</p>
+          <p>Co-author with Leon Chua of the 1976 theory of memristive devices and systems, and founding Editor-in-Chief of IEEE Transactions on VLSI Systems. Co-author on 3 of my papers.</p>
+          <div class="mini-links">
+            <a href="https://en.wikipedia.org/wiki/Sung-Mo_Kang" target="_blank" rel="noopener">Wikipedia</a>
+            <a href="https://scholar.google.com/citations?user=yJB9y2QAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            <a href="https://nisl.soe.ucsc.edu/background/" target="_blank" rel="noopener">NISL, UCSC</a>
+          </div>
+        </div>
+      </article>
+      <article class="mentor reveal">
+        <span class="avatar-initials" aria-hidden="true">VS</span>
+        <div>
+          <span class="role-pill">M.Tech Supervisor</span>
+          <h3>Prof. Varun Saxena</h3>
+          <p class="exp-sub">Faculty of Technology, University of Delhi</p>
+          <p>My M.Tech supervisor and co-author on 3 of my papers, including two first-author memristor emulator papers.</p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-title coauthor-title reveal">Lab co-authors</h3>
+    <div class="coauthors">
+      <figure class="coauthor reveal"><img src="assets/img/people/basit-makhdoomi.jpg" alt="Basit Shafat Makhdoomi" loading="lazy"><figcaption><b>Basit Shafat Makhdoomi</b><span>Ph.D. scholar, IIT (ISM) · 5 papers</span></figcaption></figure>
+      <figure class="coauthor reveal"><img src="assets/img/people/nitin-singhal.jpg" alt="Nitin Singhal" loading="lazy"><figcaption><b>Nitin Singhal</b><span>Ph.D. scholar, IIT (ISM) · 3 papers</span></figcaption></figure>
+      <figure class="coauthor reveal"><img src="assets/img/people/sourav-maji.jpg" alt="Sourav Maji" loading="lazy"><figcaption><b>Sourav Maji</b><span>Ph.D. scholar, IIT (ISM) · 2 papers</span></figcaption></figure>
+      <figure class="coauthor reveal"><img src="assets/img/people/rahul-kumar-gupta.jpg" alt="Rahul Kumar Gupta" loading="lazy"><figcaption><b>Rahul Kumar Gupta</b><span>Asst. Prof., Graphic Era University · 2 papers</span></figcaption></figure>
+      <figure class="coauthor reveal"><img src="assets/img/people/ravi-jaiswal.jpg" alt="Ravi Jaiswal" loading="lazy"><figcaption><b>Ravi Jaiswal</b><span>Ph.D. scholar, IIT (ISM) · 1 paper</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section contact" id="contact">
+  <div class="container contact-inner reveal">
+    <div class="contact-cube buoy" style="--dur:6s;--amp:12px;--tilt:2deg" aria-hidden="true">
+      <div class="mini-cube"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <p class="eyebrow"><span class="sq"></span>Contact</p>
+    <h2 class="section-title">Let's build efficient, intelligent hardware.</h2>
+    <p class="section-sub">Open to research collaborations, talks and conversations on neuromorphic and low-power VLSI design.</p>
+    <a class="btn btn-primary btn-lg" href="mailto:jnuvedant88@gmail.com"><svg class="ic"><use href="#i-mail"/></svg> jnuvedant88@gmail.com</a>
+    <div class="socials">
+      <a href="https://linkedin.com/in/endioni" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+      <a href="https://www.instagram.com/vedantupadhyay7/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg><span>Instagram</span></a>
+      <a href="https://scholar.google.com/citations?user=V34jg3cAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><svg class="ic"><use href="#i-cap"/></svg><span>Scholar</span></a>
+      <a href="https://orcid.org/0009-0003-3311-6755" target="_blank" rel="noopener" aria-label="ORCID"><span class="orcid-dot">iD</span><span>ORCID</span></a>
+      <a href="assets/cv/Vedant_Upadhyay_CV.pdf" download aria-label="Download CV"><svg class="ic"><use href="#i-download"/></svg><span>CV</span></a>
+    </div>
+    <p class="address"><svg class="ic"><use href="#i-pin"/></svg> Nanoelectronics and VLSI Research Laboratory, Dept. of Electronics Engineering, IIT (ISM) Dhanbad, Jharkhand 826004, India</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year">2026</span> Vedant Upadhyay</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close icon-btn" id="lbClose" aria-label="Close"><svg class="ic"><use href="#i-close"/></svg></button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
