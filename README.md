@@ -19,20 +19,6 @@ Publication of the Year 2026, Publications (filter + search), Research profiles,
 IEP 2026 (featured, with photo gallery), Experience (GIAN 2025, lab website, projects, reviewer service),
 Skills, Education, Awards, Mentors & co-authors, Contact.
 
-## Publish free on GitHub Pages
-
-1. Create a GitHub account (if needed) and a new **public** repository.
-   - For the address `https://<username>.github.io/`, name the repository exactly `<username>.github.io`.
-   - Any other name gives `https://<username>.github.io/<repository-name>/`.
-2. In the repository click **Add file → Upload files**, and drag in **everything inside this folder**
-   (`index.html`, `css`, `js`, `assets`, `.nojekyll`, `README.md`). `index.html` must be at the top level,
-   not inside another folder. Click **Commit changes**.
-   - Tip: `.nojekyll` is a hidden file. If your computer hides it, it's fine to skip it.
-3. Go to **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**,
-   branch **main**, folder **/ (root)**, then **Save**.
-4. Wait 1–2 minutes and open the link GitHub shows at the top of the Pages settings.
-
-To update the site later, upload the changed files again (same names) and commit.
 
 ## Common edits
 
